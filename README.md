@@ -58,6 +58,8 @@ and is explicitly excluded from the Starter plan and the free trial.
 **Frase** — publishes an agent endpoint at `frase.io/agents`. No public repository found at check
 date, so the integration surface is whatever the vendor documents.
 
+**Outrank** - documents a hosted MCP server at `https://www.outrank.so/api/mcp`, a local MCP server in the official `outrank-cli` package and a CLI. The [first-party documentation](https://www.outrank.so/mcp) covers keyword planning, article generation and publishing, Search Console and backlinks. Connecting requires organization-admin sign-in or an organization API key. Documentation checked 3 December 2026; authenticated execution was not tested.
+
 ### Partial
 
 **Surfer** — shipped a public REST API in June 2026. No MCP server found at check date, so you
