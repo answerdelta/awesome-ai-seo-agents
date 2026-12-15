@@ -7,7 +7,7 @@ with the date it was checked. Snapshot: **2026-08-07**.
 
 ## Short answer
 
-Four of the seven agents here can be driven from code today, and the gap between marketing and
+Five of the eight entries here can be driven from code today, and the gap between marketing and
 reality is wider than the category admits. **Ahrefs archived its official MCP server on
 2026-02-24** and redirects to a remote one. **Semrush has no MCP server at all** in its GitHub
 org — eleven public repos, none of them one. Meanwhile
@@ -57,6 +57,8 @@ and is explicitly excluded from the Starter plan and the free trial.
 
 **Frase** — publishes an agent endpoint at `frase.io/agents`. No public repository found at check
 date, so the integration surface is whatever the vendor documents.
+
+**SeoByAgents** — [vendor documentation](https://seobyagents.com/docs), checked 2026-12-15, describes a hosted MCP, REST API and CLI for keyword, SERP, backlink and AI-visibility research. OAuth or an API key, account activation and paid research credits are required. The [MIT repository](https://github.com/SeoByAgents/seobyagents) contains the client and skills, not the proprietary backend. It includes write and backlink-purchase tools; it does not autonomously publish site changes.
 
 ### Partial
 
